@@ -1,4 +1,5 @@
 # AsmLang - Language Reference
+This is how AI sees my programming language
 ![AsmLang Screenshot](https://drive.google.com/uc?export=view&id=1oEGlIvBB-P-xWsJRIr6hAvjcVDAx6RMs)
 A lightweight scripting language with variables, loops, functions, GUI, and dialogs.
 
